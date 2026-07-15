@@ -1,0 +1,192 @@
+
+body {
+  margin: 0px;
+  width: 100vw;
+  
+  
+}
+
+h1,h2,p{
+  margin: 0px;
+}
+
+hr {
+  width: 100%;
+  border: 0.5px solid rgb(30, 30, 30);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+.page{
+  width: 50%;
+  border: solid rgb(163, 162, 162);
+  gap: 8px;
+  
+}
+
+.header{
+  justify-content: center;
+  align-items: center;
+  padding: 2%;
+  height: 80px;
+  border: solid black;
+  position: relative;
+
+}
+
+.header img{
+  height: 70%;
+ 
+  float: left;
+  position: absolute;
+  left: 0px;
+}
+
+
+
+.searchBar{
+  justify-content: center;
+  align-items: center;
+
+}
+
+.searchBar textarea{
+  resize: none;
+  width: 95%;
+}
+
+.employeeList {
+  gap: 5px;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  
+}
+
+.employeeItem{
+
+  border: solid rgb(160, 162, 160);
+  width: 100%;
+  background-color: rgb(195, 199, 203);
+
+}
+
+
+.imgContainer{
+  width: 15%;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+  
+}
+
+.imgContainer img{
+  width: 80%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.textContainer{
+  width: 70%;
+  height: 100%;
+  padding: 2%;
+}
+
+
+
+.textContainer *{
+ 
+  padding: 5px;
+
+}
+
+.nameText{
+
+}
+
+.descText{
+  color: grey;
+  font-size: 100%;
+}
+
+
+
+
+.flex{
+  display: flex;
+}
+
+.flex_direction_column{
+  flex-direction: column;
+ 
+}
+
+.employeeShowCaseContainer{
+
+  margin: auto;
+
+  
+  width: 95%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.employeeShowCaseHeader{
+  height: 200px;
+  width: 100%;
+  border: solid rgb(183, 181, 181);
+    border-bottom: none;
+ 
+
+}
+
+.empolyeeShowCaseImgContainer{
+
+  width: 35%;
+  aspect-ratio: 1;
+  align-items: center;
+  justify-content: center;
+
+}
+
+
+.empolyeeShowCaseImgContainer img{
+  width: 80%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+}
+
+.empolyeeShowCaseTextContainer{
+
+  width: 70%;
+  height: 100%;
+  padding: 2%;
+  align-items: center;
+  justify-content: center;
+  
+  
+
+
+
+}
+
+.employeeShowCaseItem{
+  border: solid rgb(183, 181, 181);
+  height: 100px;
+  position: relative;
+  justify-content: center;
+  padding: 2%;
+
+}
+
+.employeeShowCaseItem img {
+ position: absolute;
+ height: 40%;
+ right: 10px;
+ transform: rotate(180deg);
+}
+
